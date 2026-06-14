@@ -1,0 +1,31 @@
+def print_hello(name):
+  print(f"Hello, {name}!")
+
+
+def gcd(a, b):
+
+  while b != 0:
+
+    a, b = b, a % b
+
+  return a
+
+
+print("введите номер задания (1 или 2):")
+task_number = input()
+
+if task_number == "1":
+  print("введите ваше имя:")
+  user_name = input()
+
+  print_hello(user_name)
+elif task_number == "2":
+  print("введите первое натуральное число:")
+  number1 = int(input())
+  print("введите второе натуральное число:")
+  number2 = int(input())
+
+  result = gcd(number1, number2)
+  print(f"наибольший общий делитель: {result}")
+else:
+  print("неверный номер задания.")
